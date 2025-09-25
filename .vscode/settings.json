@@ -1,0 +1,22 @@
+{
+  "cSpell.words": [
+    "BUFFERSIZE",
+    "dateutil",
+    "dotenv",
+    "errorlevel",
+    "hstack",
+    "imshow",
+    "matplotlib",
+    "numpy",
+    "opencv",
+    "pygame",
+    "RTSP",
+    "singleview",
+    "torchvision",
+    "tqdm",
+    "ultralytics",
+    "venv",
+    "xyxy",
+    "yolov"
+  ]
+}
